@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 
 [[package]]
@@ -260,7 +260,7 @@ wheels = [
 
 [[package]]
 name = "nflreadpy"
-version = "0.1.5"
+version = "0.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "platformdirs" },
@@ -270,9 +270,9 @@ dependencies = [
     { name = "requests" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/42/8d/2fc255085896895d9f332ae49bd9c2c205e2426559888329f30e9dea16a0/nflreadpy-0.1.5.tar.gz", hash = "sha256:017ce798898a88c42d1e57e5af8da24c0ba586848a2187e4db5308489d9610d8", size = 16273, upload-time = "2025-11-19T14:26:24.256Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/68/4a/8a9b1ffe38188dff5a5411b81fd2ce831401d58c431985d0e146f8bd4e34/nflreadpy-0.2.0.tar.gz", hash = "sha256:4f5f0b64ed1abc48fba084f0c63a89409f11699aaa9042f0a7083b2a27cb3ad7", size = 32762, upload-time = "2026-12-22T20:10:03.959Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/80/09f76954cddbce8f796101cfa5cc15aada520168c65e66c9a7805423a47f/nflreadpy-0.1.5-py3-none-any.whl", hash = "sha256:0370aa9834118310dea734ae07960191092a657ac47a335cd5b74121b407f957", size = 30054, upload-time = "2025-11-19T14:26:23.299Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/6d/9dfd626b90ed10672cb8035ce8108c78a6ddaa2f3e37111f8739f171cee2/nflreadpy-0.2.0-py3-none-any.whl", hash = "sha256:40542c8122bac51d02ae8ac45ccbc798d2623d34a9d3ededf0fc8ed249d001ce", size = 46588, upload-time = "2026-12-22T20:10:03.056Z" },
 ]
 
 [[package]]
@@ -556,7 +556,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "httpx", specifier = ">=0.27.0" },
-    { name = "nflreadpy", specifier = "==0.1.5" },
+    { name = "nflreadpy", specifier = "==0.2.0" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.3.0" },
     { name = "rich", specifier = ">=13.7.0" },
     { name = "typer", specifier = ">=0.12.0" },
